@@ -70,8 +70,8 @@ void mostrar(vector <cancion> canciones)
         int min=0;
         min = seg/60;
         seg = seg %60;
-        cout << "titulo de la cancion: "<<canciones[j].titulo<<endl;;
-        cout << "nombre sel artista: "<<canciones[j].artista<<endl;
+        cout << "titulo de la cancion: "<<canciones[j].titulo<<endl;
+        cout << "nombre del artista: "<<canciones[j].artista<<endl;
         cout << "duracion de la cancion: " <<min<<":"<<seg<<endl; 
     }
 }
