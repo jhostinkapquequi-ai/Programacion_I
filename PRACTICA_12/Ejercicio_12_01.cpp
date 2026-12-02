@@ -9,19 +9,19 @@
 
 using namespace std;
 
-void escribirNombres(const string &nombreArchivo);
-void leerNombres(const string &nombreArchivo);
+void escribirNombres(string &nombreArchivo);
+void leerNombres(string &nombreArchivo);
 
 int main()
 {
-    const string archivo = "nombres.txt";
+    string archivo = "nombres.txt";
     escribirNombres(archivo);
     leerNombres(archivo);
     return 0;
 }
 
 // Pide nombres al usuario y los guarda uno por línea (termina con "fin")
-void escribirNombres(const string &nombreArchivo)
+void escribirNombres(string &nombreArchivo)
 {
     ofstream salida;
     salida.open(nombreArchivo, ios::out);
@@ -46,7 +46,7 @@ void escribirNombres(const string &nombreArchivo)
 }
 
 // Lee el archivo y muestra todos los nombres en consola
-void leerNombres(const string &nombreArchivo)
+void leerNombres(string &nombreArchivo)
 {
     ifstream entrada;
     entrada.open(nombreArchivo, ios::in);
